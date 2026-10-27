@@ -1,0 +1,899 @@
+[
+  {
+    "slug": "achillea",
+    "name": "Achillea",
+    "category": "Poltrone",
+    "description": "Una scocca avvolgente e braccioli morbidi definiscono una seduta dal carattere contemporaneo.",
+    "images": [
+      {
+        "large": "assets/images/achillea-01-large.webp",
+        "thumb": "assets/images/achillea-01-thumb.webp",
+        "source": "Achillea_DSC_0030.png"
+      },
+      {
+        "large": "assets/images/achillea-02-large.webp",
+        "thumb": "assets/images/achillea-02-thumb.webp",
+        "source": "Achillea_DSC_0073.png"
+      },
+      {
+        "large": "assets/images/achillea-03-large.webp",
+        "thumb": "assets/images/achillea-03-thumb.webp",
+        "source": "Achillea_DSC_0083.png"
+      },
+      {
+        "large": "assets/images/achillea-04-large.webp",
+        "thumb": "assets/images/achillea-04-thumb.webp",
+        "source": "Achillea_DSC_0092.png"
+      },
+      {
+        "large": "assets/images/achillea-05-large.webp",
+        "thumb": "assets/images/achillea-05-thumb.webp",
+        "source": "Achillea_DSC_0120.png"
+      }
+    ]
+  },
+  {
+    "slug": "anemone",
+    "name": "Anemone",
+    "category": "Poltrone",
+    "description": "Una piccola poltrona dalle forme arrotondate e dal carattere deciso.",
+    "images": [
+      {
+        "large": "assets/images/anemone-01-large.webp",
+        "thumb": "assets/images/anemone-01-thumb.webp",
+        "source": "04 Anemone DSC0980.png"
+      },
+      {
+        "large": "assets/images/anemone-02-large.webp",
+        "thumb": "assets/images/anemone-02-thumb.webp",
+        "source": "04 Anemone DSC0984.png"
+      },
+      {
+        "large": "assets/images/anemone-03-large.webp",
+        "thumb": "assets/images/anemone-03-thumb.webp",
+        "source": "04 Anemone DSC0986.png"
+      },
+      {
+        "large": "assets/images/anemone-04-large.webp",
+        "thumb": "assets/images/anemone-04-thumb.webp",
+        "source": "04 Anemone DSC0990.png"
+      }
+    ]
+  },
+  {
+    "slug": "artemisia",
+    "name": "Artemisia",
+    "category": "Sedie",
+    "description": "Un disegno essenziale e impilabile, come mostrano le immagini del modello.",
+    "images": [
+      {
+        "large": "assets/images/artemisia-01-large.webp",
+        "thumb": "assets/images/artemisia-01-thumb.webp",
+        "source": "Artemisia_impilabile_scontorno.png"
+      }
+    ]
+  },
+  {
+    "slug": "bambu",
+    "name": "Bambù",
+    "category": "Sedie",
+    "description": "Uno schienale alto e una struttura in legno a vista disegnano una silhouette leggera.",
+    "images": [
+      {
+        "large": "assets/images/bambu-01-large.webp",
+        "thumb": "assets/images/bambu-01-thumb.webp",
+        "source": "Bambù_DSC_0353.png"
+      },
+      {
+        "large": "assets/images/bambu-02-large.webp",
+        "thumb": "assets/images/bambu-02-thumb.webp",
+        "source": "Bambù_DSC_0923.png"
+      },
+      {
+        "large": "assets/images/bambu-03-large.webp",
+        "thumb": "assets/images/bambu-03-thumb.webp",
+        "source": "Bambù_DSC_0928.png"
+      },
+      {
+        "large": "assets/images/bambu-04-large.webp",
+        "thumb": "assets/images/bambu-04-thumb.webp",
+        "source": "Bambù_DSC_0955.png"
+      },
+      {
+        "large": "assets/images/bambu-05-large.webp",
+        "thumb": "assets/images/bambu-05-thumb.webp",
+        "source": "Bambù_DSC_0967.png"
+      }
+    ]
+  },
+  {
+    "slug": "calendula",
+    "name": "Calendula",
+    "category": "Sedie",
+    "description": "Uno schienale sagomato disegna una silhouette riconoscibile.",
+    "images": [
+      {
+        "large": "assets/images/calendula-01-large.webp",
+        "thumb": "assets/images/calendula-01-thumb.webp",
+        "source": "07 Calendula DSC0943.png"
+      },
+      {
+        "large": "assets/images/calendula-02-large.webp",
+        "thumb": "assets/images/calendula-02-thumb.webp",
+        "source": "07 Calendula DSC0947.png"
+      },
+      {
+        "large": "assets/images/calendula-03-large.webp",
+        "thumb": "assets/images/calendula-03-thumb.webp",
+        "source": "07 Calendula DSC0952.png"
+      },
+      {
+        "large": "assets/images/calendula-04-large.webp",
+        "thumb": "assets/images/calendula-04-thumb.webp",
+        "source": "07 Calendula DSC1020.png"
+      }
+    ]
+  },
+  {
+    "slug": "calendula-poltrona",
+    "name": "Calendula Poltrona",
+    "category": "Poltrone",
+    "description": "Un volume accogliente, definito da braccioli e schienale in continuità.",
+    "images": [
+      {
+        "large": "assets/images/calendula-poltrona-01-large.webp",
+        "thumb": "assets/images/calendula-poltrona-01-thumb.webp",
+        "source": "08 Calendula Poltrona DSC0956.png"
+      },
+      {
+        "large": "assets/images/calendula-poltrona-02-large.webp",
+        "thumb": "assets/images/calendula-poltrona-02-thumb.webp",
+        "source": "08 Calendula Poltrona DSC0958.png"
+      },
+      {
+        "large": "assets/images/calendula-poltrona-03-large.webp",
+        "thumb": "assets/images/calendula-poltrona-03-thumb.webp",
+        "source": "08 Calendula Poltrona DSC0962.png"
+      },
+      {
+        "large": "assets/images/calendula-poltrona-04-large.webp",
+        "thumb": "assets/images/calendula-poltrona-04-thumb.webp",
+        "source": "08 Calendula Poltrona DSC0964.png"
+      }
+    ]
+  },
+  {
+    "slug": "camelia",
+    "name": "Camelia",
+    "category": "Sedie",
+    "description": "Un disegno slanciato, dal profilo continuo e dalle proporzioni eleganti.",
+    "images": [
+      {
+        "large": "assets/images/camelia-01-large.webp",
+        "thumb": "assets/images/camelia-01-thumb.webp",
+        "source": "20 Camelia DSC0932.png"
+      },
+      {
+        "large": "assets/images/camelia-02-large.webp",
+        "thumb": "assets/images/camelia-02-thumb.webp",
+        "source": "20 Camelia DSC0935.png"
+      },
+      {
+        "large": "assets/images/camelia-03-large.webp",
+        "thumb": "assets/images/camelia-03-thumb.webp",
+        "source": "20 Camelia DSC0937.png"
+      },
+      {
+        "large": "assets/images/camelia-04-large.webp",
+        "thumb": "assets/images/camelia-04-thumb.webp",
+        "source": "20 Camelia DSC0939.png"
+      }
+    ]
+  },
+  {
+    "slug": "camelia-pouf",
+    "name": "Camelia Pouf",
+    "category": "Pouf",
+    "description": "Volumi geometrici e superfici imbottite per completare lo spazio della seduta.",
+    "images": [
+      {
+        "large": "assets/images/camelia-pouf-01-large.webp",
+        "thumb": "assets/images/camelia-pouf-01-thumb.webp",
+        "source": "CameliaPouf.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "camelia-sister",
+    "name": "Camelia Sister",
+    "category": "Sedie",
+    "description": "Uno schienale slanciato e un profilo continuo per una seduta dal carattere discreto.",
+    "images": [
+      {
+        "large": "assets/images/camelia-sister-01-large.webp",
+        "thumb": "assets/images/camelia-sister-01-thumb.webp",
+        "source": "Camelia-Sister_DSC1520.png"
+      },
+      {
+        "large": "assets/images/camelia-sister-02-large.webp",
+        "thumb": "assets/images/camelia-sister-02-thumb.webp",
+        "source": "Camelia-Sister_DSC1529.png"
+      },
+      {
+        "large": "assets/images/camelia-sister-03-large.webp",
+        "thumb": "assets/images/camelia-sister-03-thumb.webp",
+        "source": "Camelia-Sister_DSC1543.png"
+      },
+      {
+        "large": "assets/images/camelia-sister-04-large.webp",
+        "thumb": "assets/images/camelia-sister-04-thumb.webp",
+        "source": "Camelia-Sister_DSC1547.png"
+      }
+    ]
+  },
+  {
+    "slug": "dalia-imbottita",
+    "name": "Dalia Imbottita",
+    "category": "Sedie",
+    "description": "Una struttura in legno a vista, uno schienale ampio e una seduta imbottita.",
+    "images": [
+      {
+        "large": "assets/images/dalia-imbottita-01-large.webp",
+        "thumb": "assets/images/dalia-imbottita-01-thumb.webp",
+        "source": "Dalia_imbottita.png"
+      }
+    ]
+  },
+  {
+    "slug": "datura",
+    "name": "Datura",
+    "category": "Sedie",
+    "description": "Il legno è protagonista: schienale arrotondato e struttura a vista, senza eccessi.",
+    "images": [
+      {
+        "large": "assets/images/datura-01-large.webp",
+        "thumb": "assets/images/datura-01-thumb.webp",
+        "source": "15 Datura DSC1071.png"
+      },
+      {
+        "large": "assets/images/datura-02-large.webp",
+        "thumb": "assets/images/datura-02-thumb.webp",
+        "source": "15 Datura DSC1073.png"
+      },
+      {
+        "large": "assets/images/datura-03-large.webp",
+        "thumb": "assets/images/datura-03-thumb.webp",
+        "source": "15 Datura DSC1075.png"
+      },
+      {
+        "large": "assets/images/datura-04-large.webp",
+        "thumb": "assets/images/datura-04-thumb.webp",
+        "source": "15 Datura DSC1077.png"
+      }
+    ]
+  },
+  {
+    "slug": "datura-imbottita",
+    "name": "Datura Imbottita",
+    "category": "Sedie",
+    "description": "Il disegno Datura incontra una seduta imbottita, lasciando in vista la struttura.",
+    "images": [
+      {
+        "large": "assets/images/datura-imbottita-01-large.webp",
+        "thumb": "assets/images/datura-imbottita-01-thumb.webp",
+        "source": "15 Datura Imb DSC1103.png"
+      }
+    ]
+  },
+  {
+    "slug": "fresia",
+    "name": "Fresia",
+    "category": "Sedie",
+    "description": "Un segno asciutto, con schienale e struttura in legno lasciati a vista.",
+    "images": [
+      {
+        "large": "assets/images/fresia-01-large.webp",
+        "thumb": "assets/images/fresia-01-thumb.webp",
+        "source": "Fresia_DEF_0240.png"
+      },
+      {
+        "large": "assets/images/fresia-02-large.webp",
+        "thumb": "assets/images/fresia-02-thumb.webp",
+        "source": "Fresia_DEF_0278.png"
+      },
+      {
+        "large": "assets/images/fresia-03-large.webp",
+        "thumb": "assets/images/fresia-03-thumb.webp",
+        "source": "Fresia_DEF_0305.png"
+      },
+      {
+        "large": "assets/images/fresia-04-large.webp",
+        "thumb": "assets/images/fresia-04-thumb.webp",
+        "source": "Fresia_DEF_0314.png"
+      },
+      {
+        "large": "assets/images/fresia-05-large.webp",
+        "thumb": "assets/images/fresia-05-thumb.webp",
+        "source": "Fresia_DEF_0325.png"
+      },
+      {
+        "large": "assets/images/fresia-06-large.webp",
+        "thumb": "assets/images/fresia-06-thumb.webp",
+        "source": "Fresia_DEF_0337.png"
+      }
+    ]
+  },
+  {
+    "slug": "fresia-legno",
+    "name": "Fresia Legno",
+    "category": "Sedie",
+    "description": "Una versione che mette al centro le superfici e la geometria del legno.",
+    "images": [
+      {
+        "large": "assets/images/fresia-legno-01-large.webp",
+        "thumb": "assets/images/fresia-legno-01-thumb.webp",
+        "source": "Fresia_Legno_DSC1496.png"
+      },
+      {
+        "large": "assets/images/fresia-legno-02-large.webp",
+        "thumb": "assets/images/fresia-legno-02-thumb.webp",
+        "source": "Fresia_Legno_DSC1497.png"
+      },
+      {
+        "large": "assets/images/fresia-legno-03-large.webp",
+        "thumb": "assets/images/fresia-legno-03-thumb.webp",
+        "source": "Fresia_Legno_DSC1503.png"
+      },
+      {
+        "large": "assets/images/fresia-legno-04-large.webp",
+        "thumb": "assets/images/fresia-legno-04-thumb.webp",
+        "source": "Fresia_Legno_DSC1510.png"
+      },
+      {
+        "large": "assets/images/fresia-legno-05-large.webp",
+        "thumb": "assets/images/fresia-legno-05-thumb.webp",
+        "source": "Fresia_Legno_DSC1514.png"
+      }
+    ]
+  },
+  {
+    "slug": "fresia-new",
+    "name": "Fresia New",
+    "category": "Sedie",
+    "description": "La famiglia Fresia in una configurazione con seduta imbottita.",
+    "images": [
+      {
+        "large": "assets/images/fresia-new-01-large.webp",
+        "thumb": "assets/images/fresia-new-01-thumb.webp",
+        "source": "Fresia_NEW_DSC1470.png"
+      },
+      {
+        "large": "assets/images/fresia-new-02-large.webp",
+        "thumb": "assets/images/fresia-new-02-thumb.webp",
+        "source": "Fresia_NEW_DSC1490.png"
+      },
+      {
+        "large": "assets/images/fresia-new-03-large.webp",
+        "thumb": "assets/images/fresia-new-03-thumb.webp",
+        "source": "Fresia_NEW_DSC1496.png"
+      },
+      {
+        "large": "assets/images/fresia-new-04-large.webp",
+        "thumb": "assets/images/fresia-new-04-thumb.webp",
+        "source": "Fresia_NEW_DSC1497.png"
+      },
+      {
+        "large": "assets/images/fresia-new-05-large.webp",
+        "thumb": "assets/images/fresia-new-05-thumb.webp",
+        "source": "Fresia_NEW_DSC1503.png"
+      }
+    ]
+  },
+  {
+    "slug": "genziana",
+    "name": "Genziana",
+    "category": "Sedie",
+    "description": "Linee pulite e uno schienale compatto per una seduta dal segno misurato.",
+    "images": [
+      {
+        "large": "assets/images/genziana-01-large.webp",
+        "thumb": "assets/images/genziana-01-thumb.webp",
+        "source": "05 Genziana DSC0992.png"
+      },
+      {
+        "large": "assets/images/genziana-02-large.webp",
+        "thumb": "assets/images/genziana-02-thumb.webp",
+        "source": "05 Genziana DSC0996.png"
+      },
+      {
+        "large": "assets/images/genziana-03-large.webp",
+        "thumb": "assets/images/genziana-03-thumb.webp",
+        "source": "05 Genziana DSC0998.png"
+      },
+      {
+        "large": "assets/images/genziana-04-large.webp",
+        "thumb": "assets/images/genziana-04-thumb.webp",
+        "source": "05 Genziana DSC1000.png"
+      }
+    ]
+  },
+  {
+    "slug": "genziana-poltrona",
+    "name": "Genziana Poltrona",
+    "category": "Poltrone",
+    "description": "La famiglia Genziana si apre in una seduta con braccioli e profilo avvolgente.",
+    "images": [
+      {
+        "large": "assets/images/genziana-poltrona-01-large.webp",
+        "thumb": "assets/images/genziana-poltrona-01-thumb.webp",
+        "source": "06 Genziana Poltrona DSC0885.png"
+      },
+      {
+        "large": "assets/images/genziana-poltrona-02-large.webp",
+        "thumb": "assets/images/genziana-poltrona-02-thumb.webp",
+        "source": "06 Genziana Poltrona DSC0887.png"
+      },
+      {
+        "large": "assets/images/genziana-poltrona-03-large.webp",
+        "thumb": "assets/images/genziana-poltrona-03-thumb.webp",
+        "source": "06 Genziana Poltrona DSC0890.png"
+      },
+      {
+        "large": "assets/images/genziana-poltrona-04-large.webp",
+        "thumb": "assets/images/genziana-poltrona-04-thumb.webp",
+        "source": "06 Genziana Poltrona DSC0891.png"
+      }
+    ]
+  },
+  {
+    "slug": "gerbera",
+    "name": "Gerbera",
+    "category": "Sedie",
+    "description": "Una silhouette leggera, con uno schienale sagomato e una seduta morbida.",
+    "images": [
+      {
+        "large": "assets/images/gerbera-01-large.webp",
+        "thumb": "assets/images/gerbera-01-thumb.webp",
+        "source": "13 Gerbera 01.png"
+      },
+      {
+        "large": "assets/images/gerbera-02-large.webp",
+        "thumb": "assets/images/gerbera-02-thumb.webp",
+        "source": "13 Gerbera 02.png"
+      },
+      {
+        "large": "assets/images/gerbera-03-large.webp",
+        "thumb": "assets/images/gerbera-03-thumb.webp",
+        "source": "13 Gerbera 03.png"
+      },
+      {
+        "large": "assets/images/gerbera-04-large.webp",
+        "thumb": "assets/images/gerbera-04-thumb.webp",
+        "source": "13 Gerbera 04.png"
+      }
+    ]
+  },
+  {
+    "slug": "gerbera-p",
+    "name": "Gerbera P",
+    "category": "Poltrone",
+    "description": "La famiglia Gerbera si esprime in una poltrona dalle linee avvolgenti.",
+    "images": [
+      {
+        "large": "assets/images/gerbera-p-01-large.webp",
+        "thumb": "assets/images/gerbera-p-01-thumb.webp",
+        "source": "Gerbera_P_DSC1553.png"
+      },
+      {
+        "large": "assets/images/gerbera-p-02-large.webp",
+        "thumb": "assets/images/gerbera-p-02-thumb.webp",
+        "source": "Gerbera_P_DSC1561.png"
+      },
+      {
+        "large": "assets/images/gerbera-p-03-large.webp",
+        "thumb": "assets/images/gerbera-p-03-thumb.webp",
+        "source": "Gerbera_P_DSC1571.png"
+      },
+      {
+        "large": "assets/images/gerbera-p-04-large.webp",
+        "thumb": "assets/images/gerbera-p-04-thumb.webp",
+        "source": "Gerbera_P_DSC1578.png"
+      }
+    ]
+  },
+  {
+    "slug": "halesia",
+    "name": "Halesia",
+    "category": "Sedie",
+    "description": "Uno schienale ampio e una struttura lineare, in un equilibrio di pieni e vuoti.",
+    "images": [
+      {
+        "large": "assets/images/halesia-01-large.webp",
+        "thumb": "assets/images/halesia-01-thumb.webp",
+        "source": "Halesia_DSC_0055.png"
+      },
+      {
+        "large": "assets/images/halesia-02-large.webp",
+        "thumb": "assets/images/halesia-02-thumb.webp",
+        "source": "Halesia_DSC_0141.png"
+      },
+      {
+        "large": "assets/images/halesia-03-large.webp",
+        "thumb": "assets/images/halesia-03-thumb.webp",
+        "source": "Halesia_DSC_0147.png"
+      },
+      {
+        "large": "assets/images/halesia-04-large.webp",
+        "thumb": "assets/images/halesia-04-thumb.webp",
+        "source": "Halesia_DSC_0168.png"
+      }
+    ]
+  },
+  {
+    "slug": "iris",
+    "name": "Iris",
+    "category": "Sedie",
+    "description": "Proporzioni equilibrate e uno schienale arrotondato danno forma a un segno familiare.",
+    "images": [
+      {
+        "large": "assets/images/iris-01-large.webp",
+        "thumb": "assets/images/iris-01-thumb.webp",
+        "source": "16 Iris DSC1004.png"
+      },
+      {
+        "large": "assets/images/iris-02-large.webp",
+        "thumb": "assets/images/iris-02-thumb.webp",
+        "source": "16 Iris DSC1010.png"
+      },
+      {
+        "large": "assets/images/iris-03-large.webp",
+        "thumb": "assets/images/iris-03-thumb.webp",
+        "source": "16 Iris DSC1012.png"
+      },
+      {
+        "large": "assets/images/iris-04-large.webp",
+        "thumb": "assets/images/iris-04-thumb.webp",
+        "source": "16 Iris DSC1016.png"
+      },
+      {
+        "large": "assets/images/iris-05-large.webp",
+        "thumb": "assets/images/iris-05-thumb.webp",
+        "source": "IRIS_DSC1465.png"
+      },
+      {
+        "large": "assets/images/iris-06-large.webp",
+        "thumb": "assets/images/iris-06-thumb.webp",
+        "source": "16 Iris DSC1016-v2.tiff"
+      }
+    ]
+  },
+  {
+    "slug": "lantana",
+    "name": "Lantana",
+    "category": "Sedie",
+    "description": "Uno schienale slanciato incontra una struttura dalle linee essenziali.",
+    "images": [
+      {
+        "large": "assets/images/lantana-01-large.webp",
+        "thumb": "assets/images/lantana-01-thumb.webp",
+        "source": "02 Lantana DSC0970.png"
+      },
+      {
+        "large": "assets/images/lantana-02-large.webp",
+        "thumb": "assets/images/lantana-02-thumb.webp",
+        "source": "02 Lantana DSC0968.tif"
+      },
+      {
+        "large": "assets/images/lantana-03-large.webp",
+        "thumb": "assets/images/lantana-03-thumb.webp",
+        "source": "02 Lantana DSC0974.jpg"
+      },
+      {
+        "large": "assets/images/lantana-04-large.webp",
+        "thumb": "assets/images/lantana-04-thumb.webp",
+        "source": "02 Lantana DSC0978.tif"
+      }
+    ]
+  },
+  {
+    "slug": "lantana-wood-alta",
+    "name": "Lantana Wood Alta",
+    "category": "Sedie",
+    "description": "Un disegno verticale e leggero, con lo schienale alto a definirne il carattere.",
+    "images": [
+      {
+        "large": "assets/images/lantana-wood-alta-01-large.webp",
+        "thumb": "assets/images/lantana-wood-alta-01-thumb.webp",
+        "source": "03 LantanaWoodAlta DSC0875.png"
+      },
+      {
+        "large": "assets/images/lantana-wood-alta-02-large.webp",
+        "thumb": "assets/images/lantana-wood-alta-02-thumb.webp",
+        "source": "03 LantanaWoodAlta DSC0879.png"
+      },
+      {
+        "large": "assets/images/lantana-wood-alta-03-large.webp",
+        "thumb": "assets/images/lantana-wood-alta-03-thumb.webp",
+        "source": "03 LantanaWoodAlta DSC0881.png"
+      },
+      {
+        "large": "assets/images/lantana-wood-alta-04-large.webp",
+        "thumb": "assets/images/lantana-wood-alta-04-thumb.webp",
+        "source": "03 LantanaWoodAlta DSC0883.png"
+      }
+    ]
+  },
+  {
+    "slug": "magnolia",
+    "name": "Magnolia",
+    "category": "Sedie",
+    "description": "Uno schienale ampio e linee lievemente inclinate compongono una seduta essenziale.",
+    "images": [
+      {
+        "large": "assets/images/magnolia-01-large.webp",
+        "thumb": "assets/images/magnolia-01-thumb.webp",
+        "source": "12 Magnolia DSC0856.png"
+      },
+      {
+        "large": "assets/images/magnolia-02-large.webp",
+        "thumb": "assets/images/magnolia-02-thumb.webp",
+        "source": "12 Magnolia DSC0860.png"
+      },
+      {
+        "large": "assets/images/magnolia-03-large.webp",
+        "thumb": "assets/images/magnolia-03-thumb.webp",
+        "source": "12 Magnolia DSC0861.png"
+      },
+      {
+        "large": "assets/images/magnolia-04-large.webp",
+        "thumb": "assets/images/magnolia-04-thumb.webp",
+        "source": "12 Magnolia DSC0864.png"
+      }
+    ]
+  },
+  {
+    "slug": "margherita",
+    "name": "Margherita",
+    "category": "Sedie",
+    "description": "Uno schienale curvo e una silhouette affusolata danno carattere alla seduta.",
+    "images": [
+      {
+        "large": "assets/images/margherita-01-large.webp",
+        "thumb": "assets/images/margherita-01-thumb.webp",
+        "source": "Margherita Back.png"
+      },
+      {
+        "large": "assets/images/margherita-02-large.webp",
+        "thumb": "assets/images/margherita-02-thumb.webp",
+        "source": "Margherita Front.png"
+      },
+      {
+        "large": "assets/images/margherita-03-large.webp",
+        "thumb": "assets/images/margherita-03-thumb.webp",
+        "source": "Margherita Persp.png"
+      }
+    ]
+  },
+  {
+    "slug": "melissa",
+    "name": "Melissa",
+    "category": "Sedie",
+    "description": "Un profilo arrotondato e una base a vista per una seduta dall’aspetto leggero.",
+    "images": [
+      {
+        "large": "assets/images/melissa-01-large.webp",
+        "thumb": "assets/images/melissa-01-thumb.webp",
+        "source": "Melissa_DSC_0175.png"
+      },
+      {
+        "large": "assets/images/melissa-02-large.webp",
+        "thumb": "assets/images/melissa-02-thumb.webp",
+        "source": "Melissa_DSC_0190.png"
+      },
+      {
+        "large": "assets/images/melissa-03-large.webp",
+        "thumb": "assets/images/melissa-03-thumb.webp",
+        "source": "Melissa_DSC_0195.png"
+      },
+      {
+        "large": "assets/images/melissa-04-large.webp",
+        "thumb": "assets/images/melissa-04-thumb.webp",
+        "source": "Melissa_DSC_0208.png"
+      }
+    ]
+  },
+  {
+    "slug": "mimosa",
+    "name": "Mimosa",
+    "category": "Sedie",
+    "description": "Un modello della collezione SETA. Contattaci per ricevere immagini e informazioni sul prodotto.",
+    "images": [],
+    "assetNote": "Immagini da esportare dai file 19 Mimosa *.afphoto."
+  },
+  {
+    "slug": "peonia",
+    "name": "Peonia",
+    "category": "Poltrone",
+    "description": "Forme morbide e braccioli integrati danno vita a una poltrona compatta.",
+    "images": [
+      {
+        "large": "assets/images/peonia-01-large.webp",
+        "thumb": "assets/images/peonia-01-thumb.webp",
+        "source": "10 Peonia DSC0919.png"
+      },
+      {
+        "large": "assets/images/peonia-02-large.webp",
+        "thumb": "assets/images/peonia-02-thumb.webp",
+        "source": "10 Peonia DSC0921.png"
+      },
+      {
+        "large": "assets/images/peonia-03-large.webp",
+        "thumb": "assets/images/peonia-03-thumb.webp",
+        "source": "10 Peonia DSC0925.png"
+      },
+      {
+        "large": "assets/images/peonia-04-large.webp",
+        "thumb": "assets/images/peonia-04-thumb.webp",
+        "source": "10 Peonia DSC0927.png"
+      }
+    ]
+  },
+  {
+    "slug": "petunia",
+    "name": "Petunia",
+    "category": "Sedie",
+    "description": "Il profilo curvo dello schienale accompagna una seduta dalle proporzioni raccolte.",
+    "images": [
+      {
+        "large": "assets/images/petunia-01-large.webp",
+        "thumb": "assets/images/petunia-01-thumb.webp",
+        "source": "09 Petunia DSC0907.png"
+      },
+      {
+        "large": "assets/images/petunia-02-large.webp",
+        "thumb": "assets/images/petunia-02-thumb.webp",
+        "source": "09 Petunia DSC0909.png"
+      },
+      {
+        "large": "assets/images/petunia-03-large.webp",
+        "thumb": "assets/images/petunia-03-thumb.webp",
+        "source": "09 Petunia DSC0913.png"
+      },
+      {
+        "large": "assets/images/petunia-04-large.webp",
+        "thumb": "assets/images/petunia-04-thumb.webp",
+        "source": "09 Petunia DSC0915.png"
+      }
+    ]
+  },
+  {
+    "slug": "pouf",
+    "name": "Pouf",
+    "category": "Pouf",
+    "description": "Una seduta bassa e compatta, dalle forme morbide e dalla base a vista.",
+    "images": [
+      {
+        "large": "assets/images/pouf-01-large.webp",
+        "thumb": "assets/images/pouf-01-thumb.webp",
+        "source": "Pouf_DSC_0001.png"
+      },
+      {
+        "large": "assets/images/pouf-02-large.webp",
+        "thumb": "assets/images/pouf-02-thumb.webp",
+        "source": "Pouf_DSC_0009.png"
+      }
+    ]
+  },
+  {
+    "slug": "pozzetto",
+    "name": "Pozzetto",
+    "category": "Poltrone",
+    "description": "Una poltrona compatta, con schienale ampio e volumi che invitano alla sosta.",
+    "images": [
+      {
+        "large": "assets/images/pozzetto-01-large.webp",
+        "thumb": "assets/images/pozzetto-01-thumb.webp",
+        "source": "22 Pozzetto 02.png"
+      },
+      {
+        "large": "assets/images/pozzetto-02-large.webp",
+        "thumb": "assets/images/pozzetto-02-thumb.webp",
+        "source": "22 Pozzetto 03.png"
+      },
+      {
+        "large": "assets/images/pozzetto-03-large.webp",
+        "thumb": "assets/images/pozzetto-03-thumb.webp",
+        "source": "22 Pozzetto 04.png"
+      },
+      {
+        "large": "assets/images/pozzetto-04-large.webp",
+        "thumb": "assets/images/pozzetto-04-thumb.webp",
+        "source": "22 Pozzetto Prova.png"
+      }
+    ]
+  },
+  {
+    "slug": "primula",
+    "name": "Primula",
+    "category": "Poltrone",
+    "description": "Un profilo avvolgente, braccioli raccolti e una seduta dalle linee morbide.",
+    "images": [
+      {
+        "large": "assets/images/primula-01-large.webp",
+        "thumb": "assets/images/primula-01-thumb.webp",
+        "source": "01 Primula DSC0869.png"
+      },
+      {
+        "large": "assets/images/primula-02-large.webp",
+        "thumb": "assets/images/primula-02-thumb.webp",
+        "source": "01 Primula DSC0865.jpg"
+      },
+      {
+        "large": "assets/images/primula-03-large.webp",
+        "thumb": "assets/images/primula-03-thumb.webp",
+        "source": "01 Primula DSC0871.jpg"
+      },
+      {
+        "large": "assets/images/primula-04-large.webp",
+        "thumb": "assets/images/primula-04-thumb.webp",
+        "source": "01 Primula DSC0873.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "rosa",
+    "name": "Rosa",
+    "category": "Sedie",
+    "description": "Una struttura a vista e uno schienale raccolto per una seduta dal tratto sobrio.",
+    "images": [
+      {
+        "large": "assets/images/rosa-01-large.webp",
+        "thumb": "assets/images/rosa-01-thumb.webp",
+        "source": "21 RosaDSC0847.png"
+      },
+      {
+        "large": "assets/images/rosa-02-large.webp",
+        "thumb": "assets/images/rosa-02-thumb.webp",
+        "source": "21 RosaDSC0849.png"
+      },
+      {
+        "large": "assets/images/rosa-03-large.webp",
+        "thumb": "assets/images/rosa-03-thumb.webp",
+        "source": "21 RosaDSC0851.png"
+      },
+      {
+        "large": "assets/images/rosa-04-large.webp",
+        "thumb": "assets/images/rosa-04-thumb.webp",
+        "source": "21 RosaDSC0852.png"
+      }
+    ]
+  },
+  {
+    "slug": "viola",
+    "name": "Viola",
+    "category": "Sedie",
+    "description": "Uno schienale alto e una silhouette sottile interpretano la seduta imbottita.",
+    "images": [
+      {
+        "large": "assets/images/viola-01-large.webp",
+        "thumb": "assets/images/viola-01-thumb.webp",
+        "source": "11 Viola DSC0899.png"
+      },
+      {
+        "large": "assets/images/viola-02-large.webp",
+        "thumb": "assets/images/viola-02-thumb.webp",
+        "source": "11 Viola DSC0901.png"
+      },
+      {
+        "large": "assets/images/viola-03-large.webp",
+        "thumb": "assets/images/viola-03-thumb.webp",
+        "source": "11 Viola DSC0903.png"
+      },
+      {
+        "large": "assets/images/viola-04-large.webp",
+        "thumb": "assets/images/viola-04-thumb.webp",
+        "source": "11 Viola DSC1034.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+Starseduti-pictures/
+qa/
+dist/
+outputs/
+__pycache__/
+*.pyc
+*.tar.gz
+.openai/*.local.*
