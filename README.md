@@ -6,7 +6,7 @@ Sito statico realizzato con il flusso Sites. La homepage e tutte le pagine navig
 
 - Homepage, catalogo prodotti, lavorazioni, storia, gallery e contatti.
 - 34 schede prodotto, con nomi ricavati dai file forniti.
-- 125 fotografie, in copie WebP ottimizzate per il sito.
+- 124 fotografie di prodotto, in copie WebP ottimizzate per il sito.
 - Filtri per tipologia, ricerca anche senza accenti, stato senza risultati e ripristino filtri.
 - Viste prodotto selezionabili e ingrandimento con frecce e tastiera.
 - Gallery filtrabile per modello, con caricamento progressivo delle fotografie.
@@ -17,9 +17,9 @@ Sito statico realizzato con il flusso Sites. La homepage e tutte le pagine navig
 
 `Starseduti-pictures` contiene gli originali, che non sono stati modificati. Le copie per il sito si trovano in `assets/images`; la relazione fra ciascuna copia e l’originale è registrata in `content/products.json`.
 
-Sono stati riuniti gli export dello stesso scatto presenti in più formati. `IRIS` e `Iris` sono riuniti nella scheda Iris. Le denominazioni tecniche presenti nei nomi file sono rese leggibili, per esempio “LantanaWoodAlta” diventa “Lantana Wood Alta”. “Gerbera P” e “Fresia New” conservano le indicazioni originali, senza attribuire significati non documentati.
+I nomi di catalogo seguono la verifica SETA. Le foto di Fresia sono raccolte sotto Fresia (seduta in legno) e Fresia Imbottita (seduta imbottita). Le foto originali di Camelia Sister sono conservate in `Starseduti-pictures/_archivio/`.
 
-**Mimosa:** i soli file disponibili sono documenti `.afphoto`, che il browser non visualizza. La scheda è presente con un avviso; occorre esportare una o più fotografie in PNG/JPEG per completarla. Artemisia e Dalia utilizzano le rispettive immagini PNG disponibili. Dimensioni, essenze specifiche, certificazioni, disponibilità e prestazioni non documentate non sono state inventate.
+Le schede Dalia, Sambuco e Mimosa usano gli scatti forniti con la verifica del catalogo. Dalia Imbottita mantiene la propria scheda. Dimensioni, essenze specifiche, certificazioni, disponibilità e prestazioni non documentate non sono state inventate.
 
 ## Fonti dei contenuti
 

@@ -13,9 +13,9 @@ def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()).strip('-')
 
 names = {'LantanaWoodAlta':'Lantana Wood Alta', 'Artemisia_impilabile_scontorno':'Artemisia',
-         'Dalia_imbottita':'Dalia Imbottita', 'CameliaPouf':'Camelia Pouf', 'Camelia-Sister':'Camelia Sister',
-         'Fresia_Legno':'Fresia Legno', 'Fresia_NEW':'Fresia New', 'Gerbera_P':'Gerbera P',
-         'Datura Imb':'Datura Imbottita', 'IRIS':'Iris'}
+         'Dalia_imbottita':'Dalia Imbottita', 'CameliaPouf':'Camelia Pouf',
+         'Mimosa_Imbottita':'Mimosa',
+         'Datura Imb':'Datura Imbottita'}
 groups = {}
 for p in sorted(SOURCE.iterdir()):
     if p.suffix.lower() not in ('.png','.jpg','.jpeg','.tif','.tiff'): continue
@@ -40,27 +40,27 @@ descriptions = {
  'Gerbera': 'Una silhouette leggera, con uno schienale sagomato e una seduta morbida.',
  'Datura': 'Il legno è protagonista: schienale arrotondato e struttura a vista, senza eccessi.',
  'Datura Imbottita': 'Il disegno Datura incontra una seduta imbottita, lasciando in vista la struttura.',
- 'Iris': 'Proporzioni equilibrate e uno schienale arrotondato danno forma a un segno familiare.',
+ 'Silene': 'Proporzioni equilibrate e uno schienale arrotondato danno forma a un segno familiare.',
  'Camelia': 'Un disegno slanciato, dal profilo continuo e dalle proporzioni eleganti.',
  'Rosa': 'Una struttura a vista e uno schienale raccolto per una seduta dal tratto sobrio.',
- 'Pozzetto': 'Una poltrona compatta, con schienale ampio e volumi che invitano alla sosta.',
+ 'Orchidea': 'Una poltrona compatta, con schienale ampio e volumi che invitano alla sosta.',
  'Achillea': 'Una scocca avvolgente e braccioli morbidi definiscono una seduta dal carattere contemporaneo.',
  'Artemisia': 'Un disegno essenziale e impilabile, come mostrano le immagini del modello.',
  'Bambù': 'Uno schienale alto e una struttura in legno a vista disegnano una silhouette leggera.',
- 'Camelia Sister': 'Uno schienale slanciato e un profilo continuo per una seduta dal carattere discreto.',
  'Camelia Pouf': 'Volumi geometrici e superfici imbottite per completare lo spazio della seduta.',
  'Dalia Imbottita': 'Una struttura in legno a vista, uno schienale ampio e una seduta imbottita.',
- 'Fresia': 'Un segno asciutto, con schienale e struttura in legno lasciati a vista.',
- 'Fresia Legno': 'Una versione che mette al centro le superfici e la geometria del legno.',
- 'Fresia New': 'La famiglia Fresia in una configurazione con seduta imbottita.',
- 'Gerbera P': 'La famiglia Gerbera si esprime in una poltrona dalle linee avvolgenti.',
+ 'Fresia': 'Sedia con struttura, schienale e seduta in legno a vista.',
+ 'Fresia Imbottita': 'La versione di Fresia con seduta imbottita e schienale in legno.',
+ 'Gerbera Poltrona': 'La famiglia Gerbera si esprime in una poltrona dalle linee avvolgenti.',
  'Halesia': 'Uno schienale ampio e una struttura lineare, in un equilibrio di pieni e vuoti.',
  'Margherita': 'Uno schienale curvo e una silhouette affusolata danno carattere alla seduta.',
  'Melissa': 'Un profilo arrotondato e una base a vista per una seduta dall’aspetto leggero.',
- 'Pouf': 'Una seduta bassa e compatta, dalle forme morbide e dalla base a vista.',
- 'Mimosa': 'Un modello della collezione SETA. Contattaci per ricevere immagini e informazioni sul prodotto.'
+ 'Camelia Pouf 4G': 'Una seduta bassa e compatta, dalle forme morbide e dalla base a vista.',
+ 'Dalia': 'Sedia con struttura, seduta e ampio schienale in legno a vista.',
+ 'Sambuco': 'Sedia con rivestimento verde, schienale alto e gambe in legno a vista.',
+ 'Mimosa': 'Sedia in legno con schienale sagomato e seduta imbottita.'
 }
-armchairs = {'Primula','Anemone','Genziana Poltrona','Calendula Poltrona','Peonia','Pozzetto','Achillea','Gerbera P'}
+armchairs = {'Primula','Anemone','Genziana Poltrona','Calendula Poltrona','Peonia','Orchidea','Achillea','Gerbera Poltrona'}
 products = []
 for name, files in groups.items():
     # Prefer PNG over duplicate TIFF/JPEG exports of the same photograph.
@@ -82,8 +82,9 @@ for name, files in groups.items():
         images.append({'large':f'assets/images/{stem}-large.webp','thumb':f'assets/images/{stem}-thumb.webp','source':p.name})
     products.append({'slug':slug(name),'name':name,'category':'Poltrone' if name in armchairs else ('Pouf' if 'Pouf' in name else 'Sedie'),'description':descriptions[name],'images':images})
 
-# The original Mimosa photographs are Affinity documents, not browser images.
-products.append({'slug':'mimosa','name':'Mimosa','category':'Sedie','description':descriptions['Mimosa'],'images':[], 'assetNote':'Immagini da esportare dai file 19 Mimosa *.afphoto.'})
+# Keep a placeholder if the web-ready Mimosa export is absent.
+if 'Mimosa' not in groups:
+    products.append({'slug':'mimosa','name':'Mimosa','category':'Sedie','description':descriptions['Mimosa'],'images':[], 'assetNote':'Immagini da esportare dai file 19 Mimosa *.afphoto.'})
 products.sort(key=lambda p: p['name'].casefold())
 dest=ROOT/'content'/'products.json'
 dest.write_text(json.dumps(products,ensure_ascii=False,indent=2),encoding='utf-8')
