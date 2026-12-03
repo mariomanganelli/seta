@@ -1,0 +1,124 @@
+.contract-home {
+    --contract-ink: #252921;
+    --contract-accent: #3e4c3a;
+    --contract-gap: clamp(52px, 7.2vw, 112px);
+    background: #f7f6f1;
+    color: var(--contract-ink);
+}
+
+.contract-hero, .contract-section { padding-inline: var(--gutter); }
+
+.contract-lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: clamp(24px, 5vw, 84px);
+    align-items: end;
+    padding-block: clamp(38px, 5.5vw, 82px) clamp(28px, 4vw, 55px);
+}
+
+.contract-lead h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+    font-size: clamp(47px, 7vw, 116px);
+    line-height: .96;
+    letter-spacing: -.065em;
+}
+
+.contract-lead em {
+    font-family: var(--serif);
+    color: var(--contract-accent);
+    letter-spacing: -.07em;
+}
+
+.contract-home p { font-size: clamp(16px, 1.32vw, 19px); }
+.contract-intro p { max-width: 34ch; margin-bottom: 20px; }
+.contract-home .button, .contract-home .text-link { font-size: 14px; }
+.contract-home .button { gap: 26px; }
+
+.contract-diptych {
+    display: grid;
+    grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr);
+    gap: 8px;
+}
+
+.contract-diptych img {
+    width: 100%;
+    height: clamp(280px, 35vw, 560px);
+    object-fit: cover;
+}
+
+.contract-diptych img:first-child { object-position: 50% 59%; }
+
+.contract-production {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: clamp(30px, 8vw, 126px);
+    align-items: center;
+    padding-block: var(--contract-gap);
+}
+
+.contract-production img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.contract-home h2 { font-size: clamp(35px, 4.8vw, 74px); }
+.contract-production p, .contract-contact p { max-width: 43ch; margin-block: 18px 22px; }
+
+.contract-collection {
+    padding-block: var(--contract-gap);
+    background: #ebe9e0;
+}
+
+.contract-heading, .contract-contact {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.contract-heading { margin-bottom: clamp(25px, 3.4vw, 46px); }
+.contract-heading p { margin-top: 10px; }
+.contract-collection .product-image { background: #f7f6f1; }
+
+.contract-contact {
+    padding-block: var(--contract-gap);
+    background: var(--contract-accent);
+    color: white;
+}
+
+.contract-contact p { color: #f0f1ec; margin-bottom: 0; }
+.contract-contact .button { flex-shrink: 0; }
+.contract-contact :focus-visible { outline-color: #fff; }
+
+@media (max-width: 760px) {
+    .contract-lead, .contract-production { grid-template-columns: 1fr; }
+    .contract-lead { gap: 20px; }
+    .contract-lead h1 { font-size: clamp(42px, 10.7vw, 76px); }
+    .contract-diptych { gap: 5px; }
+    .contract-diptych img { height: clamp(148px, 48vw, 350px); }
+    .contract-production img { grid-row: 2; }
+    .contract-heading, .contract-contact { flex-direction: column; align-items: flex-start; }
+    .contract-collection .featured-grid .product-card:last-child { display: block; }
+}
+
+@media (max-width: 520px) {
+    .contract-collection .featured-grid { grid-template-columns: 1fr; }
+    .contract-collection .product-image { min-height: 205px; }
+}
+
+
+body:has(.contract-home) .homepage-switcher { font-size: 15px; }
+body:has(.contract-home) .site-header nav > a,
+body:has(.contract-home) .menu-toggle { font-size: 16px; }
+
+.contract-collection .card-caption > span {
+    font-size: 15px;
+    color: #50564b;
+}
+
+@media (max-width: 520px) {
+    body:has(.contract-home) .homepage-switcher > a { padding-inline: 5px; }
+}

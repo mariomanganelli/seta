@@ -1,0 +1,118 @@
+/* Vers. 3: fotografie aziendali a tutta larghezza. */
+.production-hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    min-height: clamp(580px, calc(100svh - 149px), 790px);
+    overflow: hidden;
+    background: #283125;
+    color: #fff;
+}
+.production-photos, .production-slide, .production-hero::before {
+    position: absolute;
+    inset: 0;
+}
+.production-photos { z-index: -2; }
+.production-slide {
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 800ms ease;
+}
+.production-slide.is-current { opacity: 1; }
+.production-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 59%;
+    transform: scale(1.035);
+}
+.production-slide:nth-child(2) img { object-position: 52% 63%; }
+.production-slide:nth-child(3) img { object-position: 50% 50%; }
+.production-hero.is-enhanced .production-slide.is-current img { animation: production-drift 9s ease-out both; }
+.production-hero.is-enhanced .production-slide.is-current:nth-child(2) img { animation-direction: reverse; }
+.production-hero.is-paused .production-slide.is-current img { animation-play-state: paused; }
+@keyframes production-drift {
+    from { transform: translate3d(-.7%, .3%, 0) scale(1.035); }
+    to { transform: translate3d(.9%, -.5%, 0) scale(1.095); }
+}
+.production-hero::before {
+    z-index: -1;
+    content: "";
+    background:
+        linear-gradient(0deg, rgb(15 22 14 / .62), transparent 25%),
+        linear-gradient(90deg, rgb(20 26 17 / .89), rgb(20 26 17 / .73) 34%, rgb(20 26 17 / .29) 64%, rgb(20 26 17 / .08));
+}
+.production-hero .hero-copy { padding: 70px var(--gutter) 104px; }
+.production-hero .eyebrow { color: #e6ebdd; font-size: 11px; }
+.production-hero .tiny-line { background: #e6ebdd; }
+.production-hero h1 {
+    color: #fff;
+    font-size: clamp(65px, 7.4vw, 122px);
+    line-height: 1;
+    letter-spacing: -.045em;
+    margin: 24px 0;
+}
+.production-hero h1 em { color: #dce6cd; }
+.production-hero .hero-description { color: #f7f6f1; font-size: 16px; line-height: 1.55; }
+.production-hero .hero-copy .button {
+    width: auto;
+    gap: 28px;
+    padding: 14px 20px;
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 14px;
+}
+.production-hero .hero-copy .button:hover { background: #e2e6d8; }
+.production-hero .hero-story {
+    color: #fff;
+    border-color: #dce6cd;
+    font-size: 13px;
+}
+.production-hero :focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.production-controls {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+}
+.production-controls button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    color: #fff;
+    background: rgb(20 26 17 / .78);
+}
+.production-controls button:hover { background: #3b4833; }
+.production-toggle { margin-right: 7px; font-size: 16px; }
+.production-dot span {
+    width: 20px;
+    height: 2px;
+    background: #c4c8bd;
+}
+.production-dot[aria-pressed="true"] span { height: 4px; background: #fff; }
+
+@media (max-width: 700px) {
+    .production-hero { align-items: end; min-height: clamp(570px, calc(100svh - 125px), 720px); }
+    .production-hero::before {
+        background: linear-gradient(0deg, rgb(20 26 17 / .94), rgb(20 26 17 / .80) 47%, rgb(20 26 17 / .58) 72%, rgb(20 26 17 / .12));
+    }
+    .production-slide:first-child img { object-position: 45% 50%; }
+    .production-slide:nth-child(2) img { object-position: 43% 50%; }
+    .production-hero .hero-copy { padding: 130px var(--gutter) 84px; }
+    .production-hero h1 { font-size: clamp(46px, 13.8vw, 69px); margin: 18px 0; }
+    .production-hero .hero-description { max-width: 34ch; }
+
+    .production-hero .hero-copy .button { margin-right: 14px; }
+    .production-hero .hero-story { width: fit-content; margin: 12px 0 0; }
+    .production-controls { bottom: 16px; left: var(--gutter); right: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .production-slide { transition: none; }
+    .production-hero.is-enhanced .production-slide.is-current img { animation: none; }
+}
+

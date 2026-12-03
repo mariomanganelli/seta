@@ -64,3 +64,74 @@ if(form){
  });
  $('#copy-email').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#email-preview').value);$('#copy-status').textContent='Testo copiato.'}catch{const field=$('#email-preview');field.focus();field.select();$('#copy-status').textContent='Testo selezionato: premi Ctrl+C oppure usa Copia sul tuo dispositivo.'}});
 }
+
+const atlasChair = $('#atlas-chair');
+const atlasViews = $('.atlas-views');
+if (atlasChair && atlasViews) {
+    atlasViews.hidden = false;
+    const views = $$('button', atlasViews);
+    const selectView = button => {
+        if (button.getAttribute('aria-pressed') === 'true') return;
+        atlasChair.src = button.dataset.view;
+        atlasChair.alt = button.dataset.alt;
+        views.forEach(view => view.setAttribute('aria-pressed', String(view === button)));
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            atlasChair.animate([{ opacity: .48, transform: 'scale(1.025)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 240 });
+        }
+    };
+    views.forEach(button => button.addEventListener('click', () => selectView(button)));
+}
+
+const productionHero = $('.production-hero');
+if (productionHero) {
+    const slides = $$('.production-slide', productionHero);
+    const dots = $$('.production-dot', productionHero);
+    const controls = $('.production-controls', productionHero);
+    const toggle = $('.production-toggle', controls);
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    let current = 0;
+    let playing = !motion.matches;
+    let timer;
+
+    function showSlide(index) {
+        current = index;
+        slides.forEach((slide, position) => {
+            const active = position === current;
+            slide.classList.toggle('is-current', active);
+            slide.setAttribute('aria-hidden', String(!active));
+            dots[position].setAttribute('aria-pressed', String(active));
+        });
+    }
+
+    function updatePlayback() {
+        clearInterval(timer);
+        const paused = !playing || document.hidden;
+        productionHero.classList.toggle('is-paused', paused);
+        toggle.setAttribute('aria-label', playing ? 'Metti in pausa il carosello' : 'Avvia il carosello');
+        toggle.title = playing ? 'Pausa' : 'Riproduci';
+        toggle.firstElementChild.textContent = playing ? 'Ⅱ' : '▶';
+        if (!paused) {
+            timer = setInterval(() => showSlide((current + 1) % slides.length), 8500);
+        }
+    }
+
+    dots.forEach(dot => dot.addEventListener('click', () => {
+        playing = false;
+        showSlide(Number(dot.dataset.slide));
+        updatePlayback();
+    }));
+    toggle.addEventListener('click', () => {
+        playing = !playing;
+        updatePlayback();
+    });
+    motion.addEventListener('change', event => {
+        if (event.matches) {
+            playing = false;
+            updatePlayback();
+        }
+    });
+    document.addEventListener('visibilitychange', updatePlayback);
+    productionHero.classList.add('is-enhanced');
+    controls.hidden = false;
+    updatePlayback();
+}
